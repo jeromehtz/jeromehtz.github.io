@@ -1,35 +1,15 @@
-:root {
-    --ink: #18332e;
+.footer {
     --muted: #b8c9be;
-    --accent: #e8a17f;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html,
-body {
-    min-height: 100%;
-    margin: 0;
-}
-
-body {
-    display: grid;
-    place-items: center;
+    --footer-accent: #e8a17f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
     padding: 1.2rem;
     background: #18332e;
     color: #f7f7ef;
     font-family: Inter, "Segoe UI", Arial, sans-serif;
     text-align: center;
-}
-
-.footer {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.3rem;
-    width: 100%;
 }
 
 .footer p {
@@ -47,7 +27,7 @@ body {
 }
 
 .footer a:hover {
-    color: var(--accent);
+    color: var(--footer-accent);
 }
 
 .footer-links {
